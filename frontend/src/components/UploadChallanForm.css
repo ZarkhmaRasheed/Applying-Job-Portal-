@@ -1,0 +1,180 @@
+.upload-challan-container {
+margin-top: 90px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+ 
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); 
+}
+
+.upload-challan-container h2 {
+  margin-top: 30px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.instructions {
+  color: #7f8c8d;
+  margin-bottom: 25px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.file-upload-area {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.upload-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #bdc3c7;
+  border-radius: 8px;
+  padding: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-height: 200px;
+}
+
+.upload-label:hover {
+  border-color: #3498db;
+  background-color: #f8f9fa;
+}
+
+.file-input {
+  display: none;
+}
+
+.upload-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #7f8c8d;
+}
+
+.upload-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.small-text {
+  font-size: 12px;
+  margin-top: 5px;
+  color: #95a5a6;
+}
+
+.preview-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.preview-image {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.pdf-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.file-icon {
+  font-size: 48px;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+}
+
+.upload-button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.upload-button:hover {
+  background-color: #2980b9;
+}
+
+.upload-button:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #e74c3c;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.success-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #2ecc71;
+  font-weight: 500;
+  margin: 15px 0;
+}
+
+.success-icon {
+  font-size: 20px;
+}
+
+.requirements {
+  margin-top: 30px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+}
+
+.requirements h4 {
+  margin-top: 0;
+  color: #2c3e50;
+  font-size: 16px;
+}
+
+.requirements ul {
+  padding-left: 20px;
+  color: #7f8c8d;
+}
+
+.requirements li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .upload-challan-container {
+    padding: 15px;
+  }
+  
+  .upload-label {
+    padding: 20px;
+    min-height: 150px;
+  }
+}

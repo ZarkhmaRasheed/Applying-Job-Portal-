@@ -1,0 +1,645 @@
+
+
+.application-form-container {
+  width: 100%;
+  margin: 0;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+h2 {
+  color: #3498db;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+  font-size: 1.5rem;
+}
+
+h3 {
+  color: #2c3e50;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.progress-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.progress-bar::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #e0e0e0;
+  z-index: 1;
+}
+
+.progress-step {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: 30%;
+  color: #95a5a6;
+  font-size: 1rem;
+}
+
+.progress-step.active {
+  color: #3498db;
+  font-weight: bold;
+}
+
+.progress-step::before {
+  content: '';
+  display: block;
+  width: 20px;
+  height: 20px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  border: 2px solid #e0e0e0;
+}
+
+.progress-step.active::before {
+  background-color: #3498db;
+  border-color: #3498db;
+}
+
+.form-step {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form-section {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.form-section:last-child {
+  border-bottom: none;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 1rem;
+}
+
+label.required::after {
+  content: ' *';
+  color: #e74c3c;
+}
+
+input[type='text'],
+input[type='email'],
+input[type='tel'],
+input[type='date'],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  box-sizing: border-box;
+  margin-top: 5px;
+}
+
+input[type='text']:focus,
+input[type='email']:focus,
+input[type='tel']:focus,
+input[type='date']:focus,
+select:focus,
+textarea:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+input[type='checkbox'] {
+  margin-right: 10px;
+}
+
+.form-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.prev-btn {
+  background-color: #95a5a6;
+  color: white;
+}
+
+.prev-btn:hover {
+  background-color: #7f8c8d;
+}
+
+.next-btn {
+  background-color: #3498db;
+  color: white;
+}
+
+.next-btn:hover {
+  background-color: #2980b9;
+}
+
+.next-btn:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
+
+.submit-btn {
+  background-color: #2ecc71;
+  color: white;
+}
+
+.submit-btn:hover {
+  background-color: #27ae60;
+}
+
+.add-btn {
+  background-color: #f39c12;
+  color: white;
+  margin-top: 10px;
+}
+
+.add-btn:hover {
+  background-color: #e67e22;
+}
+
+.remove-btn {
+  background-color: #e74c3c;
+  color: white;
+  margin-top: 10px;
+}
+
+.remove-btn:hover {
+  background-color: #c0392b;
+}
+
+.edit-btn {
+  background-color: #3498db;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.edit-btn:hover {
+  background-color: #2980b9;
+}
+
+.cancel-btn {
+  background-color: #95a5a6;
+  color: white;
+  margin-left: 10px;
+}
+
+.cancel-btn:hover {
+  background-color: #7f8c8d;
+}
+
+.error-message {
+  color: #e74c3c;
+  font-size: 0.8rem;
+  margin-top: 5px;
+}
+
+.error {
+  border-color: #e74c3c !important;
+}
+
+.file-upload-container {
+  margin-top: 10px;
+}
+
+.file-upload-box {
+  position: relative;
+  border: 2px dashed #3498db;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  background-color: #f8fafc;
+  transition: all 0.3s;
+}
+
+.file-upload-box:hover {
+  background-color: #f0f7fd;
+}
+
+.file-input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.file-upload-label {
+  display: block;
+  cursor: pointer;
+}
+
+.upload-instructions {
+  color: #2c3e50;
+}
+
+.upload-instructions p {
+  margin: 5px 0;
+}
+
+.upload-instructions p:first-child {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #3498db;
+}
+
+.browse-btn {
+  background-color: #3498db;
+  color: white;
+  padding: 8px 16px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.browse-btn:hover {
+  background-color: #2980b9;
+}
+
+.file-preview {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #f8f9fa;
+}
+
+.preview-image-container {
+  width: 80px;
+  height: 80px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.file-info {
+  flex: 1;
+}
+
+.file-info p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #2c3e50;
+}
+
+.preview-icon {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.pdf-icon {
+  transform: rotate(-15deg);
+}
+
+
+/* ... (previous styles remain the same) */
+
+/* Academic Records Table Styles */
+.academic-records-container {
+  margin-bottom: 30px;
+}
+
+.academic-records-container h3 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.academic-records-container h4 {
+  font-size: 1.3rem;
+  color: #3498db;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.academic-records-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.academic-records-table th {
+  background-color: #3498db;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+}
+
+.academic-records-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.academic-records-table tr:nth-child(odd) {
+  background-color: #f9f9f9;
+}
+
+.academic-record-row strong {
+  color: #2c3e50;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.result-card-row {
+  background-color: #fff !important;
+}
+
+.result-card-container {
+  padding: 15px;
+  text-align: left;
+}
+
+.result-card-container h5 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.result-card-image {
+  max-width: 200px;
+  max-height: 100px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ... (rest of the styles remain the same) */
+
+
+
+/*
+.academic-records-container {
+  margin-bottom: 30px;
+}
+
+.academic-records-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.academic-records-table th,
+.academic-records-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.academic-records-table th {
+  background-color: #3498db;
+  color: white;
+  font-weight: 600;
+}
+
+.academic-records-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.academic-records-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.academic-record-row strong {
+  color: #2c3e50;
+}
+*/
+/* Experiences Table Styles */
+.experiences-container {
+  margin-bottom: 30px;
+}
+
+.experiences-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.experiences-table th,
+.experiences-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.experiences-table th {
+  background-color: #3498db;
+  color: white;
+  font-weight: 600;
+}
+
+.experiences-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.experiences-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Add Section Styles */
+.add-academic-section,
+.add-experience-section {
+  background-color: #f8fafc;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px dashed #3498db;
+  margin-top: 30px;
+}
+
+.add-academic-section h3,
+.add-experience-section h3 {
+  color: #3498db;
+  margin-top: 0;
+}
+
+/* Actions Cell */
+.actions-cell {
+  display: flex;
+  gap: 10px;
+}
+
+/* Responsive Tables */
+@media (max-width: 768px) {
+  .academic-records-table,
+  .experiences-table {
+    display: block;
+    overflow-x: auto;
+  }
+  
+  .actions-cell {
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .edit-btn,
+  .remove-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1200px) {
+  .form-step {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 992px) {
+  .form-step {
+    padding: 20px;
+  }
+  
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .application-form-container {
+    padding: 15px;
+  }
+
+  .form-step {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  .progress-step {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  .form-navigation {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .next-btn,
+  .submit-btn {
+    order: 1;
+  }
+
+  .prev-btn {
+    order: 2;
+  }
+
+  .file-preview {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
